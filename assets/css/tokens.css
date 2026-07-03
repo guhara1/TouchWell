@@ -5,34 +5,36 @@
 :root {
   --font-sans: "Pretendard", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
-  --color-bg: #070A12;
-  --color-bg-soft: #0D1220;
-  --color-bg-elevated: #121A2C;
-  --color-surface: rgba(255, 255, 255, 0.072);
-  --color-surface-strong: rgba(255, 255, 255, 0.118);
+  /* 블랙톤 배경 (순블랙에 가까운 중립 다크) */
+  --color-bg: #050506;
+  --color-bg-soft: #0B0C0E;
+  --color-bg-elevated: #141518;
+  --color-surface: rgba(255, 255, 255, 0.06);
+  --color-surface-strong: rgba(255, 255, 255, 0.11);
 
-  --color-primary: #C8A45D;
-  --color-primary-soft: #E5C878;
-  --color-primary-deep: #8B6A2F;
+  --color-primary: #D4B36A;
+  --color-primary-soft: #EBCE86;
+  --color-primary-deep: #9A763A;
 
-  --color-accent: #6DA8FF;
-  --color-accent-soft: #A9C9FF;
+  --color-accent: #7FB4FF;
+  --color-accent-soft: #B6D3FF;
 
   /* 오렌지: 제작문의 · 제휴문의 CTA 전용 */
   --color-orange: #FF7A18;
   --color-orange-soft: #FF9A47;
   --color-orange-deep: #E4620A;
 
-  --color-text: #F7F3EA;
-  --color-text-muted: #B8B2A6;
-  --color-text-soft: #8E97A8;
+  /* 밝은톤 글씨 (고대비 · 시인성 우선) */
+  --color-text: #F6F7F9;
+  --color-text-muted: #C9CDD4;
+  --color-text-soft: #9BA1AC;
 
-  --color-line: rgba(255, 255, 255, 0.12);
-  --color-line-strong: rgba(229, 200, 120, 0.36);
+  --color-line: rgba(255, 255, 255, 0.14);
+  --color-line-strong: rgba(235, 206, 134, 0.40);
 
-  --shadow-premium: 0 24px 80px rgba(0, 0, 0, 0.42);
-  --shadow-card: 0 18px 48px rgba(0, 0, 0, 0.28);
-  --shadow-glow: 0 0 60px rgba(200, 164, 93, 0.18);
+  --shadow-premium: 0 24px 80px rgba(0, 0, 0, 0.6);
+  --shadow-card: 0 18px 48px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 0 60px rgba(212, 179, 106, 0.16);
 
   --radius-xs: 8px;
   --radius-sm: 12px;
@@ -44,12 +46,17 @@
   --header-height: 74px;
 
   --gradient-hero:
-    radial-gradient(circle at 20% 20%, rgba(200, 164, 93, 0.22), transparent 32%),
-    radial-gradient(circle at 80% 10%, rgba(109, 168, 255, 0.16), transparent 28%),
-    linear-gradient(135deg, #070A12 0%, #0D1220 48%, #121A2C 100%);
+    radial-gradient(circle at 20% 18%, rgba(212, 179, 106, 0.16), transparent 34%),
+    radial-gradient(circle at 82% 8%, rgba(127, 180, 255, 0.12), transparent 30%),
+    linear-gradient(160deg, #000000 0%, #050506 46%, #0B0C0E 100%);
+
+  /* 히어로 이미지 위 텍스트 가독성용 오버레이 (이미지 추가 시 자동 적용) */
+  --hero-overlay:
+    linear-gradient(180deg, rgba(5,5,6,0.55) 0%, rgba(5,5,6,0.72) 60%, rgba(5,5,6,0.92) 100%),
+    linear-gradient(90deg, rgba(5,5,6,0.85) 0%, rgba(5,5,6,0.35) 55%, rgba(5,5,6,0.15) 100%);
 
   --gradient-card:
-    linear-gradient(145deg, rgba(255,255,255,0.11), rgba(255,255,255,0.045));
+    linear-gradient(145deg, rgba(255,255,255,0.09), rgba(255,255,255,0.035));
 
   --gradient-gold:
     linear-gradient(135deg, #E5C878 0%, #C8A45D 46%, #8B6A2F 100%);

@@ -91,28 +91,41 @@ p  { margin: 0 0 1.1em; color: var(--color-text-muted); }
   position: relative;
   overflow: hidden;
   background: var(--gradient-hero);
-  padding-block: clamp(64px, 12vw, 130px);
+  padding-block: clamp(72px, 12vw, 140px);
 }
+/* 사용자가 추가할 히어로 배경 이미지 레이어
+   → assets/img/hero.jpg 파일만 넣으면 자동 적용 (없으면 그라디언트) */
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  background-image: var(--hero-image, none);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+/* 이미지 위 어둡게 덮어 밝은 글씨 가독성 확보 */
 .hero::before {
   content: "";
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(to bottom, rgba(7,10,18,0.12), rgba(7,10,18,0.78)),
-    radial-gradient(circle at 50% 0%, rgba(255,255,255,0.08), transparent 42%);
+  background: var(--hero-overlay);
   pointer-events: none;
 }
 .hero::after {
   content: "";
   position: absolute;
-  inset: auto 8% -120px auto;
-  width: 420px; height: 420px;
-  background: rgba(200,164,93,0.16);
-  filter: blur(90px);
+  inset: auto 6% -140px auto;
+  width: 440px; height: 440px;
+  background: rgba(212,179,106,0.14);
+  filter: blur(100px);
   border-radius: 999px;
   pointer-events: none;
 }
 .hero .container { position: relative; z-index: 1; }
+.hero .lead { color: #E7E9EE; }
+/* 이미지 위 제목 가독성 보강 */
+.hero h1 { text-shadow: 0 2px 24px rgba(0,0,0,0.55); }
 .hero h1 { max-width: 18ch; }
 .hero .lead { margin-bottom: 26px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }

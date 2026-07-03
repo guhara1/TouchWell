@@ -22,6 +22,8 @@ export const site = {
   // 대표 이미지 (og:image / schema image 공통)
   ogImage: "/assets/img/og-seoul.svg",
   logo: "/assets/img/logo.svg",
+  // 히어로 배경 이미지: 이 경로에 파일만 넣으면 자동 적용(없으면 블랙 그라디언트)
+  heroImage: "/assets/img/hero.jpg",
 
   // 요금 (홈 노출)
   pricing: [

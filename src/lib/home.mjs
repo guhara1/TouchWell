@@ -121,7 +121,8 @@ export function renderHome() {
     })),
   };
 
-  const inner = `<section class="hero">
+  const inner = `<section class="hero"${site.heroImage ? ` style="--hero-image:url('${site.heroImage}')"` : ""}>
+  ${site.heroImage ? `<div class="hero__bg" role="presentation"></div>` : ""}
   <div class="container">
     <p class="eyebrow">${esc(site.brand)} · 서울 방문형 웰니스 지역 안내</p>
     <h1>${esc(h1)}</h1>
