@@ -24,9 +24,12 @@ const ROOT = dirname(fileURLToPath(import.meta.url));
 const OUT = ROOT; // 루트에 바로 생성(정적 호스팅 기준)
 
 // 히어로 배경 이미지가 실제로 있을 때만 연결(없으면 블랙 그라디언트)
-const heroExists = await access(path.join(ROOT, "assets/img/hero.jpg")).then(() => true).catch(() => false);
+const heroFile = site.heroImage ? site.heroImage.replace(/^\//, "") : "";
+const heroExists = heroFile
+  ? await access(path.join(ROOT, heroFile)).then(() => true).catch(() => false)
+  : false;
 if (!heroExists) site.heroImage = null;
-console.log(`  · 히어로 이미지: ${heroExists ? "assets/img/hero.jpg 적용" : "미첨부 → 블랙 그라디언트"}`);
+console.log(`  · 히어로 이미지: ${heroExists ? heroFile + " 적용" : "미첨부 → 블랙 그라디언트"}`);
 
 const written = [];      // { url, noindex }
 async function emit(url, html, { noindex = false } = {}) {

@@ -209,6 +209,7 @@ export function renderHome() {
       description,
       h1,
       image: img,
+      preloadImage: site.heroImage || img,
       breadcrumb: [{ name: "서울", url: "/seoul/" }],
       schema: [itemListSchema, faqSchemaObj],
     },

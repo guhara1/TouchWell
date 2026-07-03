@@ -98,17 +98,19 @@ p  { margin: 0 0 1.1em; color: var(--color-text-muted); }
 .hero__bg {
   position: absolute;
   inset: 0;
+  z-index: 0;
   background-image: var(--hero-image, none);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   pointer-events: none;
 }
-/* 이미지 위 어둡게 덮어 밝은 글씨 가독성 확보 */
+/* 이미지 위 어둡게 덮어 밝은 글씨 가독성 확보 (이미지보다 위에 렌더) */
 .hero::before {
   content: "";
   position: absolute;
   inset: 0;
+  z-index: 1;
   background: var(--hero-overlay);
   pointer-events: none;
 }
@@ -116,16 +118,20 @@ p  { margin: 0 0 1.1em; color: var(--color-text-muted); }
   content: "";
   position: absolute;
   inset: auto 6% -140px auto;
+  z-index: 1;
   width: 440px; height: 440px;
   background: rgba(212,179,106,0.14);
   filter: blur(100px);
   border-radius: 999px;
   pointer-events: none;
 }
-.hero .container { position: relative; z-index: 1; }
-.hero .lead { color: #E7E9EE; }
-/* 이미지 위 제목 가독성 보강 */
-.hero h1 { text-shadow: 0 2px 24px rgba(0,0,0,0.55); }
+.hero .container { position: relative; z-index: 2; }
+.hero .lead { color: #EDEEF2; text-shadow: 0 1px 12px rgba(0,0,0,0.6); }
+/* 이미지 위 텍스트 가독성 보강 */
+.hero h1 { text-shadow: 0 2px 26px rgba(0,0,0,0.7); }
+.hero .eyebrow { text-shadow: 0 1px 10px rgba(0,0,0,0.6); }
+.hero .hero-meta { text-shadow: 0 1px 10px rgba(0,0,0,0.7); }
+.hero .hero-meta span { color: #D4D7DD; }
 .hero h1 { max-width: 18ch; }
 .hero .lead { margin-bottom: 26px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }

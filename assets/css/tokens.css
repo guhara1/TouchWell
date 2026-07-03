@@ -52,8 +52,8 @@
 
   /* 히어로 이미지 위 텍스트 가독성용 오버레이 (이미지 추가 시 자동 적용) */
   --hero-overlay:
-    linear-gradient(180deg, rgba(5,5,6,0.55) 0%, rgba(5,5,6,0.72) 60%, rgba(5,5,6,0.92) 100%),
-    linear-gradient(90deg, rgba(5,5,6,0.85) 0%, rgba(5,5,6,0.35) 55%, rgba(5,5,6,0.15) 100%);
+    linear-gradient(180deg, rgba(5,5,6,0.44) 0%, rgba(5,5,6,0.66) 56%, rgba(5,5,6,0.92) 100%),
+    linear-gradient(90deg, rgba(5,5,6,0.80) 0%, rgba(5,5,6,0.48) 55%, rgba(5,5,6,0.22) 100%);
 
   --gradient-card:
     linear-gradient(145deg, rgba(255,255,255,0.09), rgba(255,255,255,0.035));

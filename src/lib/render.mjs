@@ -230,12 +230,12 @@ export function layout(opts, innerHtml) {
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${esc(ogImg)}">
-<meta name="theme-color" content="#070A12">
+<meta name="theme-color" content="#050506">
 <meta name="format-detection" content="telephone=yes">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="preload" as="image" href="${esc(ogImg)}">
+<link rel="preload" as="image" href="${esc(abs(opts.preloadImage || image))}">
 <link rel="stylesheet" href="/assets/css/tokens.css">
 <link rel="stylesheet" href="/assets/css/main.css">
 ${graph.map(jsonld).join("\n")}
