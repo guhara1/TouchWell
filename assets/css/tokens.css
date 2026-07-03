@@ -1,0 +1,59 @@
+/* =========================================================
+   간다GO · 디자인 토큰 (프리미엄 네이비 · 샴페인 골드)
+   Pretendard 기반 · 서울 야경 / 호텔 라운지 무드
+   ========================================================= */
+:root {
+  --font-sans: "Pretendard", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-bg: #070A12;
+  --color-bg-soft: #0D1220;
+  --color-bg-elevated: #121A2C;
+  --color-surface: rgba(255, 255, 255, 0.072);
+  --color-surface-strong: rgba(255, 255, 255, 0.118);
+
+  --color-primary: #C8A45D;
+  --color-primary-soft: #E5C878;
+  --color-primary-deep: #8B6A2F;
+
+  --color-accent: #6DA8FF;
+  --color-accent-soft: #A9C9FF;
+
+  /* 오렌지: 제작문의 · 제휴문의 CTA 전용 */
+  --color-orange: #FF7A18;
+  --color-orange-soft: #FF9A47;
+  --color-orange-deep: #E4620A;
+
+  --color-text: #F7F3EA;
+  --color-text-muted: #B8B2A6;
+  --color-text-soft: #8E97A8;
+
+  --color-line: rgba(255, 255, 255, 0.12);
+  --color-line-strong: rgba(229, 200, 120, 0.36);
+
+  --shadow-premium: 0 24px 80px rgba(0, 0, 0, 0.42);
+  --shadow-card: 0 18px 48px rgba(0, 0, 0, 0.28);
+  --shadow-glow: 0 0 60px rgba(200, 164, 93, 0.18);
+
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-xl: 40px;
+
+  --container: 1180px;
+  --header-height: 74px;
+
+  --gradient-hero:
+    radial-gradient(circle at 20% 20%, rgba(200, 164, 93, 0.22), transparent 32%),
+    radial-gradient(circle at 80% 10%, rgba(109, 168, 255, 0.16), transparent 28%),
+    linear-gradient(135deg, #070A12 0%, #0D1220 48%, #121A2C 100%);
+
+  --gradient-card:
+    linear-gradient(145deg, rgba(255,255,255,0.11), rgba(255,255,255,0.045));
+
+  --gradient-gold:
+    linear-gradient(135deg, #E5C878 0%, #C8A45D 46%, #8B6A2F 100%);
+
+  --gradient-orange:
+    linear-gradient(135deg, #FF9A47 0%, #FF7A18 48%, #E4620A 100%);
+}

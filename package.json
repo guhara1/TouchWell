@@ -1,0 +1,12 @@
+{
+  "name": "gandago-seoul",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "간다GO · 서울 출장마사지 생활권 지역 안내 정적 사이트",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node scripts/check-seo.mjs",
+    "serve": "python3 -m http.server 8080"
+  }
+}
